@@ -24,4 +24,4 @@
 
 ## 📫 Reach me
 - Email: mqutubm97@gmail.com  
-- LinkedIn: [mohammed-qutubuddin](https://linkedin.com/in/mohammed-qutubuddin)
+- LinkedIn: [mohammed-qutubuddin](www.linkedin.com/in/mohammed-qutubuddin-mohtashim)
