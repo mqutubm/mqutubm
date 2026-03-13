@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi, I'm Mohammed Qutubuddin Mohtashim 👋
 
 🎓 B.Tech CSE (AI/ML) — Methodist College of Engineering & Technology, Hyderabad  
