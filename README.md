@@ -1,27 +1,15 @@
 # Mohammed Qutubuddin Mohtashim
 
-**Computer Science student · AI/ML and Android development**
+**Computer Science · Applied AI/ML & Android**
 
-I’m pursuing a B.Tech in Computer Science and Engineering (AI/ML) at Methodist College of Engineering & Technology in Hyderabad. I’m interested in AI/ML research internships, including opportunities at IIT Hyderabad.
+I’m pursuing a B.Tech in Computer Science and Engineering with a specialization in AI and machine learning at Methodist College of Engineering & Technology in Hyderabad. My interests include data analysis, Android development, and applied AI research. I’m open to research internships, including opportunities at IIT Hyderabad.
 
 [LinkedIn](https://www.linkedin.com/in/mohammed-qutubuddin-mohtashim) · [Email](mailto:mqutubm97@gmail.com)
 
 ## Selected projects
 
-- **[Reconcile](https://github.com/mqutubm/Reconcile)** · Python, FastAPI, React  
-  An academic prototype that matches purchase orders, supplier invoices, and payments. It flags discrepancies, supports review decisions, and exports results to CSV. The README includes setup steps and a demo dataset workflow.
-- **[Iris dataset exploration](https://github.com/mqutubm/Iris_Dataset/blob/main/eda_on_iris_pt2.ipynb)** · Python, Jupyter  
-  An exploratory notebook with visualizations of the Iris dataset.
+### [Reconcile](https://github.com/mqutubm/Reconcile)
 
-## Currently building
+A three-way matching prototype for purchase orders, supplier invoices, and payment records. It flags discrepancies for review, records decisions, and exports results to CSV. The repository includes setup instructions and a sample dataset you can use to try the workflow.
 
-An Android health assistant prototype with Kotlin, Jetpack Compose, and Firebase.
-
-<details>
-<summary>Other project work</summary>
-
-- **Chess bot** · C, Python, Pygame
-- **Solar tracking system** · IoT and sensors
-- **Hackathon website** · HTML, CSS, JavaScript
-
-</details>
+**Stack** · Python, FastAPI, React
