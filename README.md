@@ -1,26 +1,27 @@
-# Hi, I'm Mohammed Qutubuddin Mohtashim 👋
+# Mohammed Qutubuddin Mohtashim
 
-🎓 B.Tech CSE (AI/ML) — Methodist College of Engineering & Technology, Hyderabad  
-🔬 Seeking Research Internship @ IIT Hyderabad  
-💻 Building: AI-Powered Health Assistant App (Kotlin + Jetpack Compose)  
-📚 Currently learning: Machine Learning · Data Science · React  
+**Computer Science student · AI/ML and Android development**
 
-## 🛠️ Tech Stack
-![C](https://img.shields.io/badge/-C-00599C?style=flat&logo=c)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat&logo=java)
-![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+I’m pursuing a B.Tech in Computer Science and Engineering (AI/ML) at Methodist College of Engineering & Technology in Hyderabad. I’m interested in AI/ML research internships, including opportunities at IIT Hyderabad.
 
-## 📌 Projects
-| Project | Tech | Status |
-|---|---|---|
-| AI Health Assistant App | Kotlin, Jetpack Compose, Firebase | 🔨 In Progress |
-| Chess Bot | C, Python, Pygame | ✅ Completed |
-| Solar Tracking System | IoT, Sensors | ✅ Completed |
-| Hackathon Website | HTML, CSS, JS | ✅ Completed |
+[LinkedIn](https://www.linkedin.com/in/mohammed-qutubuddin-mohtashim) · [Email](mailto:mqutubm97@gmail.com)
 
-## 📫 Reach me
-- Email: mqutubm97@gmail.com  
-- LinkedIn: [mohammed-qutubuddin](www.linkedin.com/in/mohammed-qutubuddin-mohtashim)
+## Selected projects
+
+- **[Reconcile](https://github.com/mqutubm/Reconcile)** · Python, FastAPI, React  
+  An academic prototype that matches purchase orders, supplier invoices, and payments. It flags discrepancies, supports review decisions, and exports results to CSV. The README includes setup steps and a demo dataset workflow.
+- **[Iris dataset exploration](https://github.com/mqutubm/Iris_Dataset/blob/main/eda_on_iris_pt2.ipynb)** · Python, Jupyter  
+  An exploratory notebook with visualizations of the Iris dataset.
+
+## Currently building
+
+An Android health assistant prototype with Kotlin, Jetpack Compose, and Firebase.
+
+<details>
+<summary>Other project work</summary>
+
+- **Chess bot** · C, Python, Pygame
+- **Solar tracking system** · IoT and sensors
+- **Hackathon website** · HTML, CSS, JavaScript
+
+</details>
