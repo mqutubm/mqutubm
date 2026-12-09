@@ -1,8 +1,8 @@
 # Mohammed Qutubuddin Mohtashim
 
-**Computer Science · Applied AI/ML & Android**
+**Computer Science · Applied AI and Machine Learning**
 
-I’m pursuing a B.Tech in Computer Science and Engineering with a specialization in AI and machine learning at Methodist College of Engineering & Technology in Hyderabad. My interests include data analysis, Android development, and applied AI research. I’m open to research internships, including opportunities at IIT Hyderabad.
+I’m pursuing a B.Tech in Computer Science and Engineering with a specialization in AI and machine learning at Methodist College of Engineering & Technology in Hyderabad. My interests include applied AI research and data analysis. I’m open to research internships, including opportunities at IIT Hyderabad.
 
 [LinkedIn](https://www.linkedin.com/in/mohammed-qutubuddin-mohtashim) · [Email](mailto:mqutubm97@gmail.com)
 
