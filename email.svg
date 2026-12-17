@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="58" viewBox="0 0 139 58" role="img" aria-label="Email">
+<title>Email</title>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+.spark {animation:shine 4s ease-in-out infinite alternate}
+.run {animation:travel 12s linear infinite}
+@keyframes shine {0% {opacity:.25}100% {opacity:1}}
+@keyframes travel {to {stroke-dashoffset:-420}}
+}
+</style>
+<defs><clipPath id="frame"><rect x="0" y="0" width="139" height="58" rx="12" fill="white" /></clipPath></defs>
+<g clip-path="url(#frame)"><rect x="0" y="0" width="139" height="58" rx="12" fill="#091122" /><path d="M18 19H47V40H18ZM19 20L32 31 46 20" fill="none" stroke="#70f4d0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="59" y="37" fill="#f3f7ff" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="22" letter-spacing="0">Email</text></g>
+</svg>
